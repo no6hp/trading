@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VRSN",
+  "symbol": "DE",
   "setup": "orb",
   "side": "buy",
   "date": "2026-11-30",
   "status": "triggered",
-  "time": "1:55 PM",
-  "bar_start": "13:50",
-  "bar_index": 52,
-  "price": 322.33,
-  "level": 322.23,
+  "time": "3:05 PM",
+  "bar_start": "15:00",
+  "bar_index": 66,
+  "price": 664.35,
+  "level": 664.28,
   "interval": "5m",
   "opening_range": {
-    "high": 322.23,
-    "low": 313.69,
+    "high": 664.28,
+    "low": 655.32,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-30T19:10:21Z",
-  "reason": "the 13:50 bar closed above the range high"
+  "checked_at": "2026-11-30T20:09:18Z",
+  "reason": "the 15:00 bar closed above the range high"
 }
