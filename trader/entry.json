@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ANT",
+  "symbol": "BE",
   "setup": "orb",
   "side": "buy",
   "date": "2026-11-30",
   "status": "triggered",
-  "time": "12:00 PM",
-  "bar_start": "11:55",
-  "bar_index": 29,
-  "price": 100.78,
-  "level": 100.32,
+  "time": "1:00 PM",
+  "bar_start": "12:55",
+  "bar_index": 41,
+  "price": 178.45,
+  "level": 178.21,
   "interval": "5m",
   "opening_range": {
-    "high": 100.32,
-    "low": 95.66,
+    "high": 178.21,
+    "low": 167.13,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-30T17:09:46Z",
-  "reason": "the 11:55 bar closed above the range high"
+  "checked_at": "2026-11-30T18:10:18Z",
+  "reason": "the 12:55 bar closed above the range high"
 }
