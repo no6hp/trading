@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "KLAC",
+  "symbol": "WDC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
   "status": "triggered",
-  "time": "11:55 AM",
-  "bar_start": "11:50",
-  "bar_index": 28,
-  "price": 150.19,
-  "level": 150.13,
+  "time": "2:55 PM",
+  "bar_start": "14:50",
+  "bar_index": 64,
+  "price": 333.39,
+  "level": 333.33,
   "interval": "5m",
   "opening_range": {
-    "high": 150.13,
-    "low": 145.67,
+    "high": 333.33,
+    "low": 321.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T17:09:45Z",
-  "reason": "the 11:50 bar closed above the range high"
+  "checked_at": "2026-12-01T20:09:27Z",
+  "reason": "the 14:50 bar closed above the range high"
 }
