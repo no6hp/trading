@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PGR",
+  "symbol": "SMMT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
   "status": "triggered",
-  "time": "11:05 AM",
-  "bar_start": "11:00",
-  "bar_index": 18,
-  "price": 230.21,
-  "level": 230.16,
+  "time": "12:00 PM",
+  "bar_start": "11:55",
+  "bar_index": 29,
+  "price": 26.75,
+  "level": 26.72,
   "interval": "5m",
   "opening_range": {
-    "high": 230.16,
-    "low": 228.26,
+    "high": 26.72,
+    "low": 24.08,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T16:09:49Z",
-  "reason": "the 11:00 bar closed above the range high"
+  "checked_at": "2026-12-02T17:09:25Z",
+  "reason": "the 11:55 bar closed above the range high"
 }
