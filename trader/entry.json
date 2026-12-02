@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "WDC",
+  "symbol": "VLO",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "status": "triggered",
-  "time": "2:55 PM",
-  "bar_start": "14:50",
-  "bar_index": 64,
-  "price": 333.39,
-  "level": 333.33,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 357.13,
+  "level": 356.0,
   "interval": "5m",
   "opening_range": {
-    "high": 333.33,
-    "low": 321.0,
+    "high": 356.0,
+    "low": 348.77,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T20:09:27Z",
-  "reason": "the 14:50 bar closed above the range high"
+  "checked_at": "2026-12-02T15:09:30Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
