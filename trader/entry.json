@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SMMT",
+  "symbol": "GMAB",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "status": "triggered",
-  "time": "12:00 PM",
-  "bar_start": "11:55",
-  "bar_index": 29,
-  "price": 26.75,
-  "level": 26.72,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 60.56,
+  "level": 60.47,
   "interval": "5m",
   "opening_range": {
-    "high": 26.72,
-    "low": 24.08,
+    "high": 60.47,
+    "low": 59.31,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T17:09:25Z",
-  "reason": "the 11:55 bar closed above the range high"
+  "checked_at": "2026-12-03T15:09:56Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
