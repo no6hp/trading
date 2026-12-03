@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GE",
+  "symbol": "HSY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "1:00 PM",
-  "bar_start": "12:55",
-  "bar_index": 41,
-  "price": 340.38,
-  "level": 340.13,
+  "time": "3:00 PM",
+  "bar_start": "14:55",
+  "bar_index": 65,
+  "price": 176.16,
+  "level": 176.08,
   "interval": "5m",
   "opening_range": {
-    "high": 340.13,
-    "low": 336.22,
+    "high": 176.08,
+    "low": 173.74,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T18:09:32Z",
-  "reason": "the 12:55 bar closed above the range high"
+  "checked_at": "2026-12-03T20:10:05Z",
+  "reason": "the 14:55 bar closed above the range high"
 }
