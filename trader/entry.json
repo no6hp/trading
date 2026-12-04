@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "HSY",
+  "symbol": "KYMR",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "status": "triggered",
-  "time": "3:00 PM",
-  "bar_start": "14:55",
-  "bar_index": 65,
-  "price": 176.16,
-  "level": 176.08,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 181.15,
+  "level": 181.03,
   "interval": "5m",
   "opening_range": {
-    "high": 176.08,
-    "low": 173.74,
+    "high": 181.03,
+    "low": 177.99,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T20:10:05Z",
-  "reason": "the 14:55 bar closed above the range high"
+  "checked_at": "2026-12-04T15:09:54Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
