@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "KYMR",
+  "symbol": "DUOL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-04",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 181.15,
-  "level": 181.03,
+  "time": "10:55 AM",
+  "bar_start": "10:50",
+  "bar_index": 16,
+  "price": 167.43,
+  "level": 166.62,
   "interval": "5m",
   "opening_range": {
-    "high": 181.03,
-    "low": 177.99,
+    "high": 166.62,
+    "low": 155.05,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T15:09:54Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-04T16:09:30Z",
+  "reason": "the 10:50 bar closed above the range high"
 }
