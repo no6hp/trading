@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ARGX",
+  "symbol": "VST",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
   "status": "triggered",
-  "time": "12:00 PM",
-  "bar_start": "11:55",
-  "bar_index": 29,
-  "price": 1191.57,
-  "level": 1190.92,
+  "time": "1:55 PM",
+  "bar_start": "13:50",
+  "bar_index": 52,
+  "price": 126.02,
+  "level": 125.94,
   "interval": "5m",
   "opening_range": {
-    "high": 1190.92,
-    "low": 1178.03,
+    "high": 125.94,
+    "low": 123.24,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T17:09:18Z",
-  "reason": "the 11:55 bar closed above the range high"
+  "checked_at": "2026-12-07T19:10:16Z",
+  "reason": "the 13:50 bar closed above the range high"
 }
