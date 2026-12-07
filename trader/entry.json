@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ADI",
+  "symbol": "BTI",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "status": "triggered",
-  "time": "11:55 AM",
-  "bar_start": "11:50",
-  "bar_index": 28,
-  "price": 357.4,
-  "level": 357.25,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 61.18,
+  "level": 61.1,
   "interval": "5m",
   "opening_range": {
-    "high": 357.25,
-    "low": 352.26,
+    "high": 61.1,
+    "low": 60.88,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T17:09:15Z",
-  "reason": "the 11:50 bar closed above the range high"
+  "checked_at": "2026-12-07T15:10:14Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
