@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "HSY",
+  "symbol": "SLB",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-08",
   "status": "triggered",
-  "time": "1:00 PM",
-  "bar_start": "12:55",
-  "bar_index": 41,
-  "price": 181.3,
-  "level": 181.13,
+  "time": "2:00 PM",
+  "bar_start": "13:55",
+  "bar_index": 53,
+  "price": 48.1,
+  "level": 48.06,
   "interval": "5m",
   "opening_range": {
-    "high": 181.13,
-    "low": 179.82,
+    "high": 48.06,
+    "low": 47.51,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-08T18:09:03Z",
-  "reason": "the 12:55 bar closed above the range high"
+  "checked_at": "2026-12-08T19:09:01Z",
+  "reason": "the 13:55 bar closed above the range high"
 }
