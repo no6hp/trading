@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CMCSA",
+  "symbol": "VRSK",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-08",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 27.11,
-  "level": 27.08,
+  "time": "11:00 AM",
+  "bar_start": "10:55",
+  "bar_index": 17,
+  "price": 208.51,
+  "level": 208.41,
   "interval": "5m",
   "opening_range": {
-    "high": 27.08,
-    "low": 26.12,
+    "high": 208.41,
+    "low": 199.71,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-08T15:09:56Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-08T16:09:58Z",
+  "reason": "the 10:55 bar closed above the range high"
 }
