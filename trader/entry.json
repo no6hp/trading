@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VRSK",
+  "symbol": "RTX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-08",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 208.51,
-  "level": 208.41,
+  "time": "12:00 PM",
+  "bar_start": "11:55",
+  "bar_index": 29,
+  "price": 203.02,
+  "level": 202.9,
   "interval": "5m",
   "opening_range": {
-    "high": 208.41,
-    "low": 199.71,
+    "high": 202.9,
+    "low": 201.34,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-08T16:09:58Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-08T17:10:03Z",
+  "reason": "the 11:55 bar closed above the range high"
 }
