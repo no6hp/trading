@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SLB",
+  "symbol": "MS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-08",
   "status": "triggered",
-  "time": "2:00 PM",
-  "bar_start": "13:55",
-  "bar_index": 53,
-  "price": 48.1,
-  "level": 48.06,
+  "time": "3:00 PM",
+  "bar_start": "14:55",
+  "bar_index": 65,
+  "price": 168.65,
+  "level": 168.62,
   "interval": "5m",
   "opening_range": {
-    "high": 48.06,
-    "low": 47.51,
+    "high": 168.62,
+    "low": 166.25,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-08T19:09:01Z",
-  "reason": "the 13:55 bar closed above the range high"
+  "checked_at": "2026-12-08T20:09:13Z",
+  "reason": "the 14:55 bar closed above the range high"
 }
