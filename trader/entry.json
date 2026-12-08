@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "RTX",
+  "symbol": "HSY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-08",
   "status": "triggered",
-  "time": "12:00 PM",
-  "bar_start": "11:55",
-  "bar_index": 29,
-  "price": 203.02,
-  "level": 202.9,
+  "time": "1:00 PM",
+  "bar_start": "12:55",
+  "bar_index": 41,
+  "price": 181.3,
+  "level": 181.13,
   "interval": "5m",
   "opening_range": {
-    "high": 202.9,
-    "low": 201.34,
+    "high": 181.13,
+    "low": 179.82,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-08T17:10:03Z",
-  "reason": "the 11:55 bar closed above the range high"
+  "checked_at": "2026-12-08T18:09:03Z",
+  "reason": "the 12:55 bar closed above the range high"
 }
