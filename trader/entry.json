@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "URI",
+  "symbol": "DNTH",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "12:55 PM",
-  "bar_start": "12:50",
-  "bar_index": 40,
-  "price": 1165.64,
-  "level": 1165.28,
+  "time": "2:55 PM",
+  "bar_start": "14:50",
+  "bar_index": 64,
+  "price": 97.05,
+  "level": 96.98,
   "interval": "5m",
   "opening_range": {
-    "high": 1165.28,
-    "low": 1122.2,
+    "high": 96.98,
+    "low": 91.83,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T18:09:11Z",
-  "reason": "the 12:50 bar closed above the range high"
+  "checked_at": "2026-12-09T20:09:18Z",
+  "reason": "the 14:50 bar closed above the range high"
 }
