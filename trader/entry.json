@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "T",
+  "symbol": "ORLY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 22.51,
-  "level": 22.47,
+  "time": "11:55 AM",
+  "bar_start": "11:50",
+  "bar_index": 28,
+  "price": 91.73,
+  "level": 91.7,
   "interval": "5m",
   "opening_range": {
-    "high": 22.47,
-    "low": 22.12,
+    "high": 91.7,
+    "low": 90.39,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T16:08:54Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-10T17:09:21Z",
+  "reason": "the 11:50 bar closed above the range high"
 }
