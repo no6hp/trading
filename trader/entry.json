@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "S",
+  "symbol": "DVN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:55 AM",
-  "bar_start": "10:50",
-  "bar_index": 16,
-  "price": 32.36,
-  "level": 32.3,
+  "time": "12:00 PM",
+  "bar_start": "11:55",
+  "bar_index": 29,
+  "price": 41.56,
+  "level": 41.55,
   "interval": "5m",
   "opening_range": {
-    "high": 32.3,
-    "low": 31.6,
+    "high": 41.55,
+    "low": 40.86,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T16:09:14Z",
-  "reason": "the 10:50 bar closed above the range high"
+  "checked_at": "2026-12-11T17:09:21Z",
+  "reason": "the 11:55 bar closed above the range high"
 }
