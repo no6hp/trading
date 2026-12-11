@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ORLY",
+  "symbol": "VKTX",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "status": "triggered",
-  "time": "11:55 AM",
-  "bar_start": "11:50",
-  "bar_index": 28,
-  "price": 91.73,
-  "level": 91.7,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 41.15,
+  "level": 41.1,
   "interval": "5m",
   "opening_range": {
-    "high": 91.7,
-    "low": 90.39,
+    "high": 41.1,
+    "low": 38.61,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T17:09:21Z",
-  "reason": "the 11:50 bar closed above the range high"
+  "checked_at": "2026-12-11T15:09:36Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
