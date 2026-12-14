@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DVN",
+  "symbol": "VRTX",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "status": "triggered",
-  "time": "12:00 PM",
-  "bar_start": "11:55",
-  "bar_index": 29,
-  "price": 41.56,
-  "level": 41.55,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 533.09,
+  "level": 532.58,
   "interval": "5m",
   "opening_range": {
-    "high": 41.55,
-    "low": 40.86,
+    "high": 532.58,
+    "low": 521.91,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T17:09:21Z",
-  "reason": "the 11:55 bar closed above the range high"
+  "checked_at": "2026-12-14T15:10:05Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
