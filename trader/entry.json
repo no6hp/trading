@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "STM",
+  "symbol": "MDT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
   "status": "triggered",
-  "time": "11:55 AM",
-  "bar_start": "11:50",
-  "bar_index": 28,
-  "price": 40.44,
-  "level": 40.31,
+  "time": "2:00 PM",
+  "bar_start": "13:55",
+  "bar_index": 53,
+  "price": 94.29,
+  "level": 94.25,
   "interval": "5m",
   "opening_range": {
-    "high": 40.31,
-    "low": 39.76,
+    "high": 94.25,
+    "low": 93.29,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T17:09:16Z",
-  "reason": "the 11:50 bar closed above the range high"
+  "checked_at": "2026-12-15T19:09:28Z",
+  "reason": "the 13:55 bar closed above the range high"
 }
