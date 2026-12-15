@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TMUS",
+  "symbol": "PLD",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 160.71,
-  "level": 160.52,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 130.01,
+  "level": 129.94,
   "interval": "5m",
   "opening_range": {
-    "high": 160.52,
-    "low": 158.69,
+    "high": 129.94,
+    "low": 127.25,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T16:09:09Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-15T15:09:43Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
