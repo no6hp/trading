@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VLO",
+  "symbol": "VRT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-16",
   "status": "triggered",
-  "time": "12:00 PM",
-  "bar_start": "11:55",
-  "bar_index": 29,
-  "price": 331.73,
-  "level": 331.51,
+  "time": "2:00 PM",
+  "bar_start": "13:55",
+  "bar_index": 53,
+  "price": 180.8,
+  "level": 180.48,
   "interval": "5m",
   "opening_range": {
-    "high": 331.51,
-    "low": 325.46,
+    "high": 180.48,
+    "low": 174.99,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-16T17:10:38Z",
-  "reason": "the 11:55 bar closed above the range high"
+  "checked_at": "2026-12-16T19:10:02Z",
+  "reason": "the 13:55 bar closed above the range high"
 }
