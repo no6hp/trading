@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VRT",
+  "symbol": "WDC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-16",
   "status": "triggered",
-  "time": "2:00 PM",
-  "bar_start": "13:55",
-  "bar_index": 53,
-  "price": 180.8,
-  "level": 180.48,
+  "time": "3:00 PM",
+  "bar_start": "14:55",
+  "bar_index": 65,
+  "price": 345.48,
+  "level": 344.86,
   "interval": "5m",
   "opening_range": {
-    "high": 180.48,
-    "low": 174.99,
+    "high": 344.86,
+    "low": 330.3,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-16T19:10:02Z",
-  "reason": "the 13:55 bar closed above the range high"
+  "checked_at": "2026-12-16T20:10:36Z",
+  "reason": "the 14:55 bar closed above the range high"
 }
