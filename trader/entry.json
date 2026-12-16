@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MDT",
+  "symbol": "EXC",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "status": "triggered",
-  "time": "2:00 PM",
-  "bar_start": "13:55",
-  "bar_index": 53,
-  "price": 94.29,
-  "level": 94.25,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 42.65,
+  "level": 42.57,
   "interval": "5m",
   "opening_range": {
-    "high": 94.25,
-    "low": 93.29,
+    "high": 42.57,
+    "low": 42.35,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T19:09:28Z",
-  "reason": "the 13:55 bar closed above the range high"
+  "checked_at": "2026-12-16T15:09:17Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
