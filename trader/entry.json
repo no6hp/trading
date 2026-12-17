@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ABT",
+  "symbol": "SHW",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-17",
   "status": "triggered",
-  "time": "11:55 AM",
-  "bar_start": "11:50",
-  "bar_index": 28,
-  "price": 103.85,
-  "level": 103.84,
+  "time": "12:55 PM",
+  "bar_start": "12:50",
+  "bar_index": 40,
+  "price": 334.48,
+  "level": 334.1,
   "interval": "5m",
   "opening_range": {
-    "high": 103.84,
-    "low": 102.59,
+    "high": 334.1,
+    "low": 328.05,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T17:09:20Z",
-  "reason": "the 11:50 bar closed above the range high"
+  "checked_at": "2026-12-17T18:09:47Z",
+  "reason": "the 12:50 bar closed above the range high"
 }
