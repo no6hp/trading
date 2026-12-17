@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "UBER",
+  "symbol": "ABT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-17",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 59.72,
-  "level": 59.57,
+  "time": "11:55 AM",
+  "bar_start": "11:50",
+  "bar_index": 28,
+  "price": 103.85,
+  "level": 103.84,
   "interval": "5m",
   "opening_range": {
-    "high": 59.57,
-    "low": 58.42,
+    "high": 103.84,
+    "low": 102.59,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T15:10:32Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-17T17:09:20Z",
+  "reason": "the 11:50 bar closed above the range high"
 }
