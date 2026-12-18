@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GILD",
+  "symbol": "HD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 155.91,
-  "level": 155.88,
+  "time": "11:55 AM",
+  "bar_start": "11:50",
+  "bar_index": 28,
+  "price": 334.2,
+  "level": 334.14,
   "interval": "5m",
   "opening_range": {
-    "high": 155.88,
-    "low": 153.16,
+    "high": 334.14,
+    "low": 329.66,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T16:09:52Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-18T17:09:25Z",
+  "reason": "the 11:50 bar closed above the range high"
 }
