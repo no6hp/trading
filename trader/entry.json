@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "EOG",
+  "symbol": "GILD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 140.02,
-  "level": 139.91,
+  "time": "11:00 AM",
+  "bar_start": "10:55",
+  "bar_index": 17,
+  "price": 155.91,
+  "level": 155.88,
   "interval": "5m",
   "opening_range": {
-    "high": 139.91,
-    "low": 138.81,
+    "high": 155.88,
+    "low": 153.16,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T15:09:58Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-18T16:09:52Z",
+  "reason": "the 10:55 bar closed above the range high"
 }
