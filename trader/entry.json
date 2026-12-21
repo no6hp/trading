@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CSCO",
+  "symbol": "CSX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-21",
   "status": "triggered",
-  "time": "12:50 PM",
-  "bar_start": "12:45",
-  "bar_index": 39,
-  "price": 131.95,
-  "level": 131.94,
+  "time": "1:55 PM",
+  "bar_start": "13:50",
+  "bar_index": 52,
+  "price": 48.12,
+  "level": 48.11,
   "interval": "5m",
   "opening_range": {
-    "high": 131.94,
-    "low": 130.15,
+    "high": 48.11,
+    "low": 47.62,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-21T18:09:38Z",
-  "reason": "the 12:45 bar closed above the range high"
+  "checked_at": "2026-12-21T19:09:26Z",
+  "reason": "the 13:50 bar closed above the range high"
 }
