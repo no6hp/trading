@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SHOP",
+  "symbol": "SCHW",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 174.93,
-  "level": 174.52,
+  "time": "10:50 AM",
+  "bar_start": "10:45",
+  "bar_index": 15,
+  "price": 95.25,
+  "level": 95.05,
   "interval": "5m",
   "opening_range": {
-    "high": 174.52,
-    "low": 171.03,
+    "high": 95.05,
+    "low": 94.46,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T15:09:39Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-22T16:09:16Z",
+  "reason": "the 10:45 bar closed above the range high"
 }
