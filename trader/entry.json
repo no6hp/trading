@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DELL",
+  "symbol": "MSI",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
   "status": "triggered",
-  "time": "11:50 AM",
-  "bar_start": "11:45",
-  "bar_index": 27,
-  "price": 342.77,
-  "level": 342.75,
+  "time": "1:00 PM",
+  "bar_start": "12:55",
+  "bar_index": 41,
+  "price": 566.52,
+  "level": 566.49,
   "interval": "5m",
   "opening_range": {
-    "high": 342.75,
-    "low": 336.0,
+    "high": 566.49,
+    "low": 561.8,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T17:09:37Z",
-  "reason": "the 11:45 bar closed above the range high"
+  "checked_at": "2026-12-22T18:08:57Z",
+  "reason": "the 12:55 bar closed above the range high"
 }
