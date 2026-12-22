@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MSI",
+  "symbol": "CB",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
   "status": "triggered",
-  "time": "1:00 PM",
-  "bar_start": "12:55",
-  "bar_index": 41,
-  "price": 566.52,
-  "level": 566.49,
+  "time": "1:55 PM",
+  "bar_start": "13:50",
+  "bar_index": 52,
+  "price": 360.03,
+  "level": 360.0,
   "interval": "5m",
   "opening_range": {
-    "high": 566.49,
-    "low": 561.8,
+    "high": 360.0,
+    "low": 358.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T18:08:57Z",
-  "reason": "the 12:55 bar closed above the range high"
+  "checked_at": "2026-12-22T19:09:17Z",
+  "reason": "the 13:50 bar closed above the range high"
 }
