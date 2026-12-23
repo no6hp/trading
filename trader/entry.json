@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CB",
+  "symbol": "NFLX",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "status": "triggered",
-  "time": "1:55 PM",
-  "bar_start": "13:50",
-  "bar_index": 52,
-  "price": 360.03,
-  "level": 360.0,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 64.07,
+  "level": 64.06,
   "interval": "5m",
   "opening_range": {
-    "high": 360.0,
-    "low": 358.0,
+    "high": 64.06,
+    "low": 63.4,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T19:09:17Z",
-  "reason": "the 13:50 bar closed above the range high"
+  "checked_at": "2026-12-23T15:09:30Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
