@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SYK",
+  "symbol": "DEO",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "11:55 AM",
-  "bar_start": "11:50",
-  "bar_index": 28,
-  "price": 296.23,
-  "level": 295.85,
+  "time": "12:50 PM",
+  "bar_start": "12:45",
+  "bar_index": 39,
+  "price": 97.87,
+  "level": 97.86,
   "interval": "5m",
   "opening_range": {
-    "high": 295.85,
-    "low": 291.78,
+    "high": 97.86,
+    "low": 97.54,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T17:09:36Z",
-  "reason": "the 11:50 bar closed above the range high"
+  "checked_at": "2026-12-23T18:08:51Z",
+  "reason": "the 12:45 bar closed above the range high"
 }
