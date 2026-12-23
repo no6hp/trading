@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "LMT",
+  "symbol": "SYK",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 622.49,
-  "level": 622.22,
+  "time": "11:55 AM",
+  "bar_start": "11:50",
+  "bar_index": 28,
+  "price": 296.23,
+  "level": 295.85,
   "interval": "5m",
   "opening_range": {
-    "high": 622.22,
-    "low": 618.34,
+    "high": 295.85,
+    "low": 291.78,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T16:09:20Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-23T17:09:36Z",
+  "reason": "the 11:50 bar closed above the range high"
 }
