@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DEO",
+  "symbol": "PWR",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "12:50 PM",
-  "bar_start": "12:45",
-  "bar_index": 39,
-  "price": 97.87,
-  "level": 97.86,
+  "time": "1:50 PM",
+  "bar_start": "13:45",
+  "bar_index": 51,
+  "price": 660.55,
+  "level": 660.46,
   "interval": "5m",
   "opening_range": {
-    "high": 97.86,
-    "low": 97.54,
+    "high": 660.46,
+    "low": 653.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T18:08:51Z",
-  "reason": "the 12:45 bar closed above the range high"
+  "checked_at": "2026-12-23T19:09:11Z",
+  "reason": "the 13:45 bar closed above the range high"
 }
