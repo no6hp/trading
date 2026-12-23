@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NFLX",
+  "symbol": "LMT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 64.07,
-  "level": 64.06,
+  "time": "11:00 AM",
+  "bar_start": "10:55",
+  "bar_index": 17,
+  "price": 622.49,
+  "level": 622.22,
   "interval": "5m",
   "opening_range": {
-    "high": 64.06,
-    "low": 63.4,
+    "high": 622.22,
+    "low": 618.34,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T15:09:30Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-23T16:09:20Z",
+  "reason": "the 10:55 bar closed above the range high"
 }
