@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PANW",
+  "symbol": "MS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-24",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 505.42,
-  "level": 504.84,
+  "time": "10:50 AM",
+  "bar_start": "10:45",
+  "bar_index": 15,
+  "price": 168.84,
+  "level": 168.75,
   "interval": "5m",
   "opening_range": {
-    "high": 504.84,
-    "low": 496.8,
+    "high": 168.75,
+    "low": 167.6,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-24T15:09:21Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-24T16:09:21Z",
+  "reason": "the 10:45 bar closed above the range high"
 }
