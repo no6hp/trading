@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NTSK",
+  "symbol": "FITB",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-28",
   "status": "triggered",
-  "time": "2:00 PM",
-  "bar_start": "13:55",
-  "bar_index": 53,
-  "price": 40.13,
-  "level": 40.1,
+  "time": "2:55 PM",
+  "bar_start": "14:50",
+  "bar_index": 64,
+  "price": 47.33,
+  "level": 47.31,
   "interval": "5m",
   "opening_range": {
-    "high": 40.1,
-    "low": 39.09,
+    "high": 47.31,
+    "low": 47.01,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-28T19:10:29Z",
-  "reason": "the 13:55 bar closed above the range high"
+  "checked_at": "2026-12-28T20:09:16Z",
+  "reason": "the 14:50 bar closed above the range high"
 }
