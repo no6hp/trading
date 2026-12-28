@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GNRC",
+  "symbol": "PEP",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-28",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 241.06,
-  "level": 240.21,
+  "time": "10:50 AM",
+  "bar_start": "10:45",
+  "bar_index": 15,
+  "price": 142.43,
+  "level": 142.4,
   "interval": "5m",
   "opening_range": {
-    "high": 240.21,
-    "low": 236.99,
+    "high": 142.4,
+    "low": 141.45,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-28T15:09:07Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-28T16:09:42Z",
+  "reason": "the 10:45 bar closed above the range high"
 }
