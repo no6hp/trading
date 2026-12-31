@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "S",
+  "symbol": "CVNA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 39.92,
-  "level": 39.86,
+  "time": "2:55 PM",
+  "bar_start": "14:50",
+  "bar_index": 64,
+  "price": 77.58,
+  "level": 77.21,
   "interval": "5m",
   "opening_range": {
-    "high": 39.86,
-    "low": 38.62,
+    "high": 77.21,
+    "low": 76.1,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T15:09:13Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-31T20:10:05Z",
+  "reason": "the 14:50 bar closed above the range high"
 }
